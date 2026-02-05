@@ -1,0 +1,11 @@
+{
+  "name": "consumer",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@some-package/config": "file:../fake-config-packed.tgz",
+    "stylelint": "17.1.1",
+    "typescript": "5.9.3"
+  },
+  "packageManager": "yarn@4.12.0"
+}
